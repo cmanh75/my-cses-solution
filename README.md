@@ -1,6 +1,6 @@
 # CSES Problem Set solutions
 
-My C++ solutions to the [CSES Problem Set](https://cses.fi/problemset/). **224 of 400** problems solved as of 22 December 2026; 186 of them have their code here.
+My C++ solutions to the [CSES Problem Set](https://cses.fi/problemset/). **224 of 400** problems solved as of 22 December 2026; all of them have their code here.
 
 Folders follow the categories on CSES.
 
@@ -33,7 +33,7 @@ Folders follow the categories on CSES.
 - [Weird Algorithm](https://cses.fi/problemset/task/1068) — [code](introductory-problems/weird-algorithm.cpp)
 - [Missing Number](https://cses.fi/problemset/task/1083) — [code](introductory-problems/missing-number.cpp)
 - [Repetitions](https://cses.fi/problemset/task/1069) — [code](introductory-problems/repetitions.cpp)
-- [Increasing Array](https://cses.fi/problemset/task/1094) — code not added yet
+- [Increasing Array](https://cses.fi/problemset/task/1094) — [code](introductory-problems/increasing-array.cpp)
 - [Permutations](https://cses.fi/problemset/task/1070) — [code](introductory-problems/permutations.cpp)
 - [Number Spiral](https://cses.fi/problemset/task/1071) — [code](introductory-problems/number-spiral.cpp)
 - [Two Knights](https://cses.fi/problemset/task/1072) — [code](introductory-problems/two-knights.cpp)
@@ -47,9 +47,9 @@ Folders follow the categories on CSES.
 - [Creating Strings](https://cses.fi/problemset/task/1622) — [code](introductory-problems/creating-strings.cpp)
 - [Apple Division](https://cses.fi/problemset/task/1623) — [code](introductory-problems/apple-division.cpp)
 - [Chessboard and Queens](https://cses.fi/problemset/task/1624) — [code](introductory-problems/chessboard-and-queens.cpp)
-- [Knight Moves Grid](https://cses.fi/problemset/task/3217) — code not added yet
+- [Knight Moves Grid](https://cses.fi/problemset/task/3217) — [code](introductory-problems/knight-moves-grid.cpp)
 - [Digit Queries](https://cses.fi/problemset/task/2431) — [code](introductory-problems/digit-queries.cpp)
-- [String Reorder](https://cses.fi/problemset/task/1743) — code not added yet
+- [String Reorder](https://cses.fi/problemset/task/1743) — [code](introductory-problems/string-reorder.cpp)
 - [Grid Path Description](https://cses.fi/problemset/task/1625) — [code](introductory-problems/grid-path-description.cpp)
 
 ### Sorting and Searching
@@ -69,8 +69,8 @@ Folders follow the categories on CSES.
 - [Playlist](https://cses.fi/problemset/task/1141) — [code](sorting-and-searching/playlist.cpp)
 - [Towers](https://cses.fi/problemset/task/1073) — [code](sorting-and-searching/towers.cpp)
 - [Traffic Lights](https://cses.fi/problemset/task/1163) — [code](sorting-and-searching/traffic-lights.cpp)
-- [Distinct Values Subarrays](https://cses.fi/problemset/task/3420) — code not added yet
-- [Distinct Values Subsequences](https://cses.fi/problemset/task/3421) — code not added yet
+- [Distinct Values Subarrays](https://cses.fi/problemset/task/3420) — [code](sorting-and-searching/distinct-values-subarrays.cpp)
+- [Distinct Values Subsequences](https://cses.fi/problemset/task/3421) — [code](sorting-and-searching/distinct-values-subsequences.cpp)
 - [Josephus Problem I](https://cses.fi/problemset/task/2162) — [code](sorting-and-searching/josephus-problem-i.cpp)
 - [Josephus Problem II](https://cses.fi/problemset/task/2163) — [code](sorting-and-searching/josephus-problem-ii.cpp)
 - [Nested Ranges Check](https://cses.fi/problemset/task/2168) — [code](sorting-and-searching/nested-ranges-check.cpp)
@@ -105,7 +105,7 @@ Folders follow the categories on CSES.
 - [Money Sums](https://cses.fi/problemset/task/1745) — [code](dynamic-programming/money-sums.cpp)
 - [Removal Game](https://cses.fi/problemset/task/1097) — [code](dynamic-programming/removal-game.cpp)
 - [Two Sets II](https://cses.fi/problemset/task/1093) — [code](dynamic-programming/two-sets-ii.cpp)
-- [Mountain Range](https://cses.fi/problemset/task/3314) — code not added yet
+- [Mountain Range](https://cses.fi/problemset/task/3314) — [code](dynamic-programming/mountain-range.cpp)
 - [Increasing Subsequence](https://cses.fi/problemset/task/1145) — [code](dynamic-programming/increasing-subsequence.cpp)
 - [Projects](https://cses.fi/problemset/task/1140) — [code](dynamic-programming/projects.cpp)
 - [Elevator Rides](https://cses.fi/problemset/task/1653) — [code](dynamic-programming/elevator-rides.cpp)
@@ -145,9 +145,9 @@ Folders follow the categories on CSES.
 - [Mail Delivery](https://cses.fi/problemset/task/1691) — [code](graph-algorithms/mail-delivery.cpp)
 - [Hamiltonian Flights](https://cses.fi/problemset/task/1690) — [code](graph-algorithms/hamiltonian-flights.cpp)
 - [Download Speed](https://cses.fi/problemset/task/1694) — [code](graph-algorithms/download-speed.cpp)
-- [Police Chase](https://cses.fi/problemset/task/1695) — code not added yet
+- [Police Chase](https://cses.fi/problemset/task/1695) — [code](graph-algorithms/police-chase.cpp)
 - [School Dance](https://cses.fi/problemset/task/1696) — [code](graph-algorithms/school-dance.cpp)
-- [Distinct Routes](https://cses.fi/problemset/task/1711) — code not added yet
+- [Distinct Routes](https://cses.fi/problemset/task/1711) — [code](graph-algorithms/distinct-routes.cpp)
 
 ### Range Queries
 
@@ -179,7 +179,7 @@ Folders follow the categories on CSES.
 - [Tree Distances II](https://cses.fi/problemset/task/1133) — [code](tree-algorithms/tree-distances-ii.cpp)
 - [Company Queries I](https://cses.fi/problemset/task/1687) — [code](tree-algorithms/company-queries-i.cpp)
 - [Company Queries II](https://cses.fi/problemset/task/1688) — [code](tree-algorithms/company-queries-ii.cpp)
-- [Distance Queries](https://cses.fi/problemset/task/1135) — code not added yet
+- [Distance Queries](https://cses.fi/problemset/task/1135) — [code](tree-algorithms/distance-queries.cpp)
 - [Counting Paths](https://cses.fi/problemset/task/1136) — [code](tree-algorithms/counting-paths.cpp)
 - [Subtree Queries](https://cses.fi/problemset/task/1137) — [code](tree-algorithms/subtree-queries.cpp)
 - [Path Queries](https://cses.fi/problemset/task/1138) — [code](tree-algorithms/path-queries.cpp)
@@ -205,7 +205,7 @@ Folders follow the categories on CSES.
 - [Fibonacci Numbers](https://cses.fi/problemset/task/1722) — [code](mathematics/fibonacci-numbers.cpp)
 - [Throwing Dice](https://cses.fi/problemset/task/1096) — [code](mathematics/throwing-dice.cpp)
 - [Graph Paths I](https://cses.fi/problemset/task/1723) — [code](mathematics/graph-paths-i.cpp)
-- [Triangle Number Sums](https://cses.fi/problemset/task/3406) — code not added yet
+- [Triangle Number Sums](https://cses.fi/problemset/task/3406) — [code](mathematics/triangle-number-sums.cpp)
 - [Nim Game I](https://cses.fi/problemset/task/1730) — [code](mathematics/nim-game-i.cpp)
 
 ### String Algorithms
@@ -216,12 +216,12 @@ Folders follow the categories on CSES.
 - [Finding Periods](https://cses.fi/problemset/task/1733) — [code](string-algorithms/finding-periods.cpp)
 - [Minimal Rotation](https://cses.fi/problemset/task/1110) — [code](string-algorithms/minimal-rotation.cpp)
 - [Longest Palindrome](https://cses.fi/problemset/task/1111) — [code](string-algorithms/longest-palindrome.cpp)
-- [Palindrome Queries](https://cses.fi/problemset/task/2420) — code not added yet
+- [Palindrome Queries](https://cses.fi/problemset/task/2420) — [code](string-algorithms/palindrome-queries.cpp)
 - [Finding Patterns](https://cses.fi/problemset/task/2102) — [code](string-algorithms/finding-patterns.cpp)
-- [Counting Patterns](https://cses.fi/problemset/task/2103) — code not added yet
-- [Pattern Positions](https://cses.fi/problemset/task/2104) — code not added yet
+- [Counting Patterns](https://cses.fi/problemset/task/2103) — [code](string-algorithms/counting-patterns.cpp)
+- [Pattern Positions](https://cses.fi/problemset/task/2104) — [code](string-algorithms/pattern-positions.cpp)
 - [Distinct Substrings](https://cses.fi/problemset/task/2105) — [code](string-algorithms/distinct-substrings.cpp)
-- [Distinct Subsequences](https://cses.fi/problemset/task/1149) — code not added yet
+- [Distinct Subsequences](https://cses.fi/problemset/task/1149) — [code](string-algorithms/distinct-subsequences.cpp)
 
 ### Geometry
 
@@ -238,17 +238,17 @@ Folders follow the categories on CSES.
 - [Corner Subgrid Count](https://cses.fi/problemset/task/2137) — [code](advanced-techniques/corner-subgrid-count.cpp)
 - [Reachable Nodes](https://cses.fi/problemset/task/2138) — [code](advanced-techniques/reachable-nodes.cpp)
 - [Reachability Queries](https://cses.fi/problemset/task/2143) — [code](advanced-techniques/reachability-queries.cpp)
-- [Cut and Paste](https://cses.fi/problemset/task/2072) — code not added yet
-- [Substring Reversals](https://cses.fi/problemset/task/2073) — code not added yet
-- [Reversals and Sums](https://cses.fi/problemset/task/2074) — code not added yet
+- [Cut and Paste](https://cses.fi/problemset/task/2072) — [code](advanced-techniques/cut-and-paste.cpp)
+- [Substring Reversals](https://cses.fi/problemset/task/2073) — [code](advanced-techniques/substring-reversals.cpp)
+- [Reversals and Sums](https://cses.fi/problemset/task/2074) — [code](advanced-techniques/reversals-and-sums.cpp)
 - [Necessary Roads](https://cses.fi/problemset/task/2076) — [code](advanced-techniques/necessary-roads.cpp)
 - [Necessary Cities](https://cses.fi/problemset/task/2077) — [code](advanced-techniques/necessary-cities.cpp)
-- [Eulerian Subgraphs](https://cses.fi/problemset/task/2078) — code not added yet
-- [Monster Game I](https://cses.fi/problemset/task/2084) — code not added yet
-- [Monster Game II](https://cses.fi/problemset/task/2085) — code not added yet
+- [Eulerian Subgraphs](https://cses.fi/problemset/task/2078) — [code](advanced-techniques/eulerian-subgraphs.cpp)
+- [Monster Game I](https://cses.fi/problemset/task/2084) — [code](advanced-techniques/monster-game-i.cpp)
+- [Monster Game II](https://cses.fi/problemset/task/2085) — [code](advanced-techniques/monster-game-ii.cpp)
 - [Subarray Squares](https://cses.fi/problemset/task/2086) — [code](advanced-techniques/subarray-squares.cpp)
-- [Houses and Schools](https://cses.fi/problemset/task/2087) — code not added yet
-- [Knuth Division](https://cses.fi/problemset/task/2088) — code not added yet
+- [Houses and Schools](https://cses.fi/problemset/task/2087) — [code](advanced-techniques/houses-and-schools.cpp)
+- [Knuth Division](https://cses.fi/problemset/task/2088) — [code](advanced-techniques/knuth-division.cpp)
 - [New Roads Queries](https://cses.fi/problemset/task/2101) — [code](advanced-techniques/new-roads-queries.cpp)
 - [Dynamic Connectivity](https://cses.fi/problemset/task/2133) — [code](advanced-techniques/dynamic-connectivity.cpp)
 
@@ -259,49 +259,49 @@ Folders follow the categories on CSES.
 
 ### Interactive Problems
 
-- [Hidden Integer](https://cses.fi/problemset/task/3112) — code not added yet
-- [Hidden Permutation](https://cses.fi/problemset/task/3139) — code not added yet
+- [Hidden Integer](https://cses.fi/problemset/task/3112) — [code](interactive-problems/hidden-integer.cpp)
+- [Hidden Permutation](https://cses.fi/problemset/task/3139) — [code](interactive-problems/hidden-permutation.cpp)
 
 ### Bitwise Operations
 
 - [Counting Bits](https://cses.fi/problemset/task/1146) — [code](bitwise-operations/counting-bits.cpp)
 - [Maximum Xor Subarray](https://cses.fi/problemset/task/1655) — [code](bitwise-operations/maximum-xor-subarray.cpp)
-- [Maximum Xor Subset](https://cses.fi/problemset/task/3191) — code not added yet
-- [Number of Subset Xors](https://cses.fi/problemset/task/3211) — code not added yet
+- [Maximum Xor Subset](https://cses.fi/problemset/task/3191) — [code](bitwise-operations/maximum-xor-subset.cpp)
+- [Number of Subset Xors](https://cses.fi/problemset/task/3211) — [code](bitwise-operations/number-of-subset-xors.cpp)
 - [SOS Bit Problem](https://cses.fi/problemset/task/1654) — [code](bitwise-operations/sos-bit-problem.cpp)
 
 ### Advanced Graph Problems
 
 - [Acyclic Graph Edges](https://cses.fi/problemset/task/1756) — [code](advanced-graph-problems/acyclic-graph-edges.cpp)
-- [Graph Girth](https://cses.fi/problemset/task/1707) — code not added yet
+- [Graph Girth](https://cses.fi/problemset/task/1707) — [code](advanced-graph-problems/graph-girth.cpp)
 
 ### Counting Problems
 
-- [Empty String](https://cses.fi/problemset/task/1080) — code not added yet
-- [Permutation Inversions](https://cses.fi/problemset/task/2229) — code not added yet
+- [Empty String](https://cses.fi/problemset/task/1080) — [code](counting-problems/empty-string.cpp)
+- [Permutation Inversions](https://cses.fi/problemset/task/2229) — [code](counting-problems/permutation-inversions.cpp)
 
 ### Additional Problems I
 
 - [Shortest Subsequence](https://cses.fi/problemset/task/1087) — [code](additional-problems-i/shortest-subsequence.cpp)
-- [Distinct Values Sum](https://cses.fi/problemset/task/3150) — code not added yet
-- [Distinct Values Splits](https://cses.fi/problemset/task/3190) — code not added yet
+- [Distinct Values Sum](https://cses.fi/problemset/task/3150) — [code](additional-problems-i/distinct-values-sum.cpp)
+- [Distinct Values Splits](https://cses.fi/problemset/task/3190) — [code](additional-problems-i/distinct-values-splits.cpp)
 - [Swap Game](https://cses.fi/problemset/task/1670) — [code](additional-problems-i/swap-game.cpp)
 - [Multiplication Table](https://cses.fi/problemset/task/2422) — [code](additional-problems-i/multiplication-table.cpp)
 - [Advertisement](https://cses.fi/problemset/task/1142) — [code](additional-problems-i/advertisement.cpp)
-- [Special Substrings](https://cses.fi/problemset/task/2186) — code not added yet
+- [Special Substrings](https://cses.fi/problemset/task/2186) — [code](additional-problems-i/special-substrings.cpp)
 - [Bit Inversions](https://cses.fi/problemset/task/1188) — [code](additional-problems-i/bit-inversions.cpp)
-- [Writing Numbers](https://cses.fi/problemset/task/1086) — code not added yet
+- [Writing Numbers](https://cses.fi/problemset/task/1086) — [code](additional-problems-i/writing-numbers.cpp)
 - [Maximum Building I](https://cses.fi/problemset/task/1147) — [code](additional-problems-i/maximum-building-i.cpp)
-- [Cyclic Array](https://cses.fi/problemset/task/1191) — code not added yet
+- [Cyclic Array](https://cses.fi/problemset/task/1191) — [code](additional-problems-i/cyclic-array.cpp)
 
 ### Additional Problems II
 
 - [Increasing Array II](https://cses.fi/problemset/task/2132) — [code](additional-problems-ii/increasing-array-ii.cpp)
-- [Swap Round Sorting](https://cses.fi/problemset/task/1698) — code not added yet
-- [Grid Puzzle I](https://cses.fi/problemset/task/2432) — code not added yet
-- [Book Shop II](https://cses.fi/problemset/task/1159) — code not added yet
+- [Swap Round Sorting](https://cses.fi/problemset/task/1698) — [code](additional-problems-ii/swap-round-sorting.cpp)
+- [Grid Puzzle I](https://cses.fi/problemset/task/2432) — [code](additional-problems-ii/grid-puzzle-i.cpp)
+- [Book Shop II](https://cses.fi/problemset/task/1159) — [code](additional-problems-ii/book-shop-ii.cpp)
 - [Stick Divisions](https://cses.fi/problemset/task/1161) — [code](additional-problems-ii/stick-divisions.cpp)
-- [Coding Company](https://cses.fi/problemset/task/1665) — code not added yet
+- [Coding Company](https://cses.fi/problemset/task/1665) — [code](additional-problems-ii/coding-company.cpp)
 
 ## Not accepted yet
 
